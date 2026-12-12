@@ -513,7 +513,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6142649186374058552, guid: e4c25694c82c88b49acc32c770b15916, type: 3}
       propertyPath: m_Name
-      value: Spaceship
+      value: Ship
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
